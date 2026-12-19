@@ -1,6 +1,6 @@
 {
-  "versionCode": 21,
-  "versionName": "1.7.9",
+  "versionCode": 22,
+  "versionName": "1.0",
   "apkUrl": "https://github.com/GappSheR/Sea-battle/raw/main/SeaBattle_GappSheR.apk",
-  "changelog": "Онлайн-матчи с синхронизацией ходов и выстрелов, подбор случайного соперника по Elo (±200), удалены LAN/VPN и Гибрид"
+  "changelog": "Релиз 1.0: онлайн-матчи, подбор соперника по Elo (±200), управление группами и чатами"
 }
