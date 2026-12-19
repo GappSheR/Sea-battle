@@ -1,6 +1,6 @@
 {
-  "versionCode": 16,
-  "versionName": "1.7.4",
+  "versionCode": 17,
+  "versionName": "1.7.5",
   "apkUrl": "https://github.com/GappSheR/Sea-battle/raw/main/SeaBattle_GappSheR.apk",
-  "changelog": "Сброс пароля по 6-значному коду на почту, управление лобби и заявки на вход"
+  "changelog": "Управление группами (фото, переименование, участники, удаление), редактирование и удаление сообщений, выбор Google-аккаунта"
 }
