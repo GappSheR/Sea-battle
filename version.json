@@ -1,6 +1,6 @@
 {
-  "versionCode": 18,
-  "versionName": "1.7.6",
+  "versionCode": 19,
+  "versionName": "1.7.7",
   "apkUrl": "https://github.com/GappSheR/Sea-battle/raw/main/SeaBattle_GappSheR.apk",
-  "changelog": "Онлайн-лобби вместо Bluetooth при приглашении, роли Игрок/Наблюдатель и чат лобби"
+  "changelog": "Онлайн-статус с названием игры, кнопка Войти в лобби, клик по участнику (ЛС/роль/исключить), готовность игроков и заявки в друзья"
 }
