@@ -1,0 +1,6 @@
+{
+  "versionCode": 16,
+  "versionName": "1.7.4",
+  "apkUrl": "https://github.com/GappSheR/Sea-battle/raw/main/SeaBattle_GappSheR.apk",
+  "changelog": "Сброс пароля по 6-значному коду на почту, управление лобби (открытое/по приглашению) и заявки на вход"
+}
